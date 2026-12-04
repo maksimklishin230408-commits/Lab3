@@ -189,7 +189,7 @@ namespace Project
             {
                 for (int k = 0; k < x.Length; k++)
                 {
-                    Console.WriteLine(x[k] + " ");
+                    Console.Write(x[k] + " ");
                 }
 
                 Console.WriteLine();
